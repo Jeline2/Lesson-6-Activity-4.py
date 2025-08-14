@@ -1,0 +1,17 @@
+lst = ['apple,Mango,Kiwi,Strawberry']
+print("Length of first list is:",len(lst))
+print("First Element is:",lst[0])
+print("Last Element:",lst[-1])
+lst.append('Dragon Fruit')
+print("Updated list:",lst)
+lst.remove("Mango")
+print("Updated list:",lst)
+lst.pop(1)
+print("Updated list:",lst)
+lst.reverse()
+print("Reversed list:",lst)
+print("Multiplication on list:",lst*2)
+lst=lst[:4]
+print("Sliced list:",lst)
+lst.clear()
+print ("updated list:",lst)
